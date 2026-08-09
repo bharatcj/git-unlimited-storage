@@ -1,0 +1,64 @@
+[project]
+name = "gitstore"
+version = "1.0.0"
+description = "Use a private GitHub repository as a free, versioned file storage backend"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Bharat CJ", email = "bharatchijay@gmail.com" }]
+keywords = [
+    "github",
+    "storage",
+    "object-storage",
+    "file-upload",
+    "free-hosting",
+    "cdn",
+    "jsdelivr",
+    "s3-alternative",
+    "media-storage",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: System :: Archiving",
+]
+dependencies = ["httpx>=0.27"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24", "ruff>=0.6"]
+server = ["fastapi>=0.110", "python-multipart>=0.0.9", "uvicorn>=0.29"]
+
+[project.scripts]
+gitstore = "gitstore.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bharatcj/git-unlimited-storage"
+Source = "https://github.com/bharatcj/git-unlimited-storage"
+Issues = "https://github.com/bharatcj/git-unlimited-storage/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gitstore"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"examples/*" = ["B008"]

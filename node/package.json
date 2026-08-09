@@ -1,0 +1,55 @@
+{
+  "name": "gitstore",
+  "version": "1.0.0",
+  "description": "Use a private GitHub repository as a free, versioned file storage backend",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./config": "./src/config.js",
+    "./keys": "./src/keys.js",
+    "./signing": "./src/signing.js",
+    "./validation": "./src/validation.js"
+  },
+  "bin": {
+    "gitstore": "./bin/gitstore.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "doctor": "node bin/gitstore.js doctor"
+  },
+  "keywords": [
+    "github",
+    "storage",
+    "object-storage",
+    "file-upload",
+    "free-hosting",
+    "cdn",
+    "jsdelivr",
+    "s3-alternative",
+    "media-storage",
+    "image-hosting"
+  ],
+  "author": "Bharat CJ <bharatchijay@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bharatcj/git-unlimited-storage.git",
+    "directory": "node"
+  },
+  "bugs": {
+    "url": "https://github.com/bharatcj/git-unlimited-storage/issues"
+  },
+  "homepage": "https://github.com/bharatcj/git-unlimited-storage#readme",
+  "dependencies": {},
+  "devDependencies": {}
+}
