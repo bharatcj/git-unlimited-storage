@@ -3,7 +3,7 @@ import { test } from 'node:test';
 
 import { DOCUMENT, IMAGE, inspect, sniff } from '../src/validation.js';
 import { PayloadTooLarge, ValidationError } from '../src/errors.js';
-import { JPEG_STUB, PDF_STUB, PNG_1PX, SVG_STUB } from './fake-github.js';
+import { JPEG_STUB, PDF_STUB, PNG_1PX, SVG_STUB } from '../fixtures/fake-github.js';
 
 test('sniff detects png', () => {
   const found = sniff(PNG_1PX);

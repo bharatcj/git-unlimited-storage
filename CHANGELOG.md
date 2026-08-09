@@ -29,6 +29,6 @@ First public release. Python and Node implementations with identical behaviour.
 - Command line tool with `put`, `get`, `ls`, `rm`, `url` and `doctor`.
 - FastAPI and Express reference services covering upload, delete, streaming proxy
   and signed links.
-- 78 tests across both implementations, all running offline.
+- 77 tests across both implementations, all running offline.
 - Documentation covering setup, internals, configuration, serving, limits,
   security and deletion.

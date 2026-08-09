@@ -51,7 +51,7 @@ jobs:
           node-version: ${{ matrix.node-version }}
 
       - name: Test
-        run: node --test test/
+        run: node --test
 
   secrets:
     name: Secret scan

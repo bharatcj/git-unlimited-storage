@@ -9,7 +9,7 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-000000.svg"></a>
   <a href="python/"><img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB.svg"></a>
   <a href="node/"><img alt="Node 18+" src="https://img.shields.io/badge/node-18%2B-339933.svg"></a>
-  <a href=".github/workflows/ci.yml"><img alt="Tests" src="https://img.shields.io/badge/tests-78%20passing-success.svg"></a>
+  <a href=".github/workflows/ci.yml"><img alt="Tests" src="https://img.shields.io/badge/tests-77%20passing-success.svg"></a>
   <a href="#contributing"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"></a>
 </p>
 
@@ -89,7 +89,7 @@ That is what is packaged here, with the application specific parts removed.
 | **Public CDN mode** | For genuinely public assets, serve from jsDelivr at zero bandwidth cost. |
 | **A real CLI** | `put`, `get`, `ls`, `rm`, `url`, and `doctor`, which fails loudly if your storage repository is public. |
 | **Free versioning** | Every write is a commit. Your audit log and your undo button were included. |
-| **78 tests, no network** | Both suites run against an in-memory GitHub. No token needed to contribute. |
+| **77 tests, no network** | Both suites run against an in-memory GitHub. No token needed to contribute. |
 
 ## Quick start: Python
 

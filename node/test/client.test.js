@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { GitStore } from '../src/client.js';
 import { createConfig } from '../src/config.js';
 import { ObjectNotFound, ValidationError } from '../src/errors.js';
-import { JPEG_STUB, PDF_STUB, PNG_1PX, createFakeGitHub } from './fake-github.js';
+import { JPEG_STUB, PDF_STUB, PNG_1PX, createFakeGitHub } from '../fixtures/fake-github.js';
 
 function makeStore(overrides = {}) {
   const github = createFakeGitHub();

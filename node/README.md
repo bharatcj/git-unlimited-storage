@@ -137,5 +137,5 @@ Every failure is a `GitStoreError` subclass carrying `statusCode` and `code`:
 npm test
 ```
 
-Forty tests run against an in-memory GitHub built on a `fetch` stub, so the suite
-needs no token and no network.
+Thirty nine tests run against an in-memory GitHub built on a `fetch` stub, so the
+suite needs no token and no network.
